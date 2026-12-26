@@ -1,6 +1,6 @@
 import telebot
 
-bot = telebot.TeleBot('6451835913:AAHGP4CtMcBMH4QOk963EVbmNlU7n5sjvVc')
+bot = telebot.TeleBot('API_TOKEN')
 
 @bot.message_handler(commands=['start'])
 def start(message):
